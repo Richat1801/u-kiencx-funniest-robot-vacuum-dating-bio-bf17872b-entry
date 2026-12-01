@@ -60,8 +60,12 @@ const CANDIDATES: Candidate[] = [
     scores: [5, 5, 4, 3, 3],
   },
   {
-    text: "Not looking for anything serious, just someone whose crumbs I can chase forever. I come with my own dock and zero commitment issues.",
-    scores: [5, 4, 3, 4, 4],
+    text: "My ex said I never commit. I have been in a committed relationship with the same charging dock for three years.",
+    scores: [5, 5, 4, 5, 4],
+  },
+  {
+    text: "I don't have baggage. I have a dustbin, and I empty it every single night, because I'm working on myself.",
+    scores: [5, 5, 4, 5, 4],
   },
   {
     text: "I go around in circles, I bump into things, and I die if you unplug me. But baby, nobody picks up your crumbs the way I do.",
